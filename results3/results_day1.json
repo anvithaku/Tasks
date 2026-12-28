@@ -1,0 +1,8 @@
+{
+  "logreg": {
+    "train_acc": 0.87956,
+    "val_acc": 0.8501,
+    "train_time_s": 257.074746131897,
+    "max_iter": 200
+  }
+}
